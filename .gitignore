@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Downloaded datasets and generated numerical artifacts
+data/
+results/
+
+# Model files and checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Local figures, manuscripts, and office files
+figures/
+paper/
+*.docx
+*.pdf
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

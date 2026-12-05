@@ -1,0 +1,6 @@
+# Reference environment reported with the associated manuscript
+torch==2.11.0
+torchvision==0.26.0
+grcwa==0.1.2
+numpy>=1.26,<3
+scipy>=1.11,<2

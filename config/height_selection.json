@@ -1,0 +1,16 @@
+{
+  "selected_height_nm": 1250.0,
+  "decision": "retain",
+  "basis": "Multi-objective comparison under the corrected homogeneous fused-silica model; no height was selected from the legacy substrate library.",
+  "selected_at_T_ge_0.8": {
+    "amorphous": {"count": 65, "largest_phase_gap_rad": 0.46326149228891467, "circular_phase_coverage_rad": 5.819923814890672},
+    "crystalline": {"count": 61, "largest_phase_gap_rad": 0.40349503889120353, "circular_phase_coverage_rad": 5.879690268288383},
+    "maximum_aspect_ratio": 12.5
+  },
+  "fine_scan_1500_nm_at_T_ge_0.8": {
+    "amorphous": {"count": 70, "largest_phase_gap_rad": 0.21831573711113128, "circular_phase_coverage_rad": 6.0648695700684545},
+    "crystalline": {"count": 47, "largest_phase_gap_rad": 0.4247257908615847, "circular_phase_coverage_rad": 5.8584595163180015},
+    "maximum_aspect_ratio": 15.0
+  },
+  "rationale": "The 1500 nm design improves amorphous coverage, but the 1250 nm design provides 14 more crystalline points with T >= 0.8 and a lower maximum aspect ratio while maintaining circular coverage above 5.81 rad in both states. The 1250 nm design is therefore retained as the lower-aspect-ratio, high-transmission-count compromise; neither design is described as gapless full 2-pi coverage."
+}
